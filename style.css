@@ -1,0 +1,86 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101c3c, #513c81);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 25px #0005;
+}
+
+.logo {
+  color: #493b91;
+  font-size: 25px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #25234b;
+}
+
+.subtitle {
+  color: gray;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 22px;
+  background: #51419b;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+button:active {
+  background: #30236d;
+}
+
+a {
+  color: #51419b;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.forgot {
+  text-align: right;
+  margin-top: 15px;
+}
+
+#message {
+  color: #d22;
+  margin: 10px;
+}

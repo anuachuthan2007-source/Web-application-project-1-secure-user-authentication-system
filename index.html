@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureAuth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="logo">🔐 SecureAuth</div>
+
+  <div id="authSection">
+    <h2>Welcome Back!</h2>
+    <p class="subtitle">Login to your secure account</p>
+
+    <div id="message"></div>
+
+    <form id="loginForm">
+      <label>Email Address</label>
+      <input type="email" id="email" placeholder="Enter email" required>
+
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password" required>
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p class="forgot">
+      <a href="#" id="forgot">Forgot Password?</a>
+    </p>
+
+    <p>Don't have an account?
+      <a href="#" id="showRegister">Register</a>
+    </p>
+
+    <form id="registerForm" hidden>
+      <h3>Create Account</h3>
+
+      <label>Full Name</label>
+      <input type="text" id="name" required>
+
+      <label>Email</label>
+      <input type="email" id="regEmail" required>
+
+      <label>Password</label>
+      <input type="password" id="regPassword" minlength="8" required>
+
+      <button type="submit">Create Account</button>
+      <p><a href="#" id="showLogin">Back to Login</a></p>
+    </form>
+  </div>
+
+  <div id="dashboard" hidden>
+    <h2>Dashboard</h2>
+    <p id="welcome"></p>
+    <p>You are successfully logged in!</p>
+
+    <button id="profileBtn">My Profile</button>
+    <button id="changePasswordBtn">Change Password</button>
+    <button id="logout">Logout</button>
+  </div>
+
+  <div id="profile" hidden>
+    <h2>My Profile</h2>
+
+    <p><strong>Full Name:</strong></p>
+    <p id="profileName"></p>
+
+    <p><strong>Email Address:</strong></p>
+    <p id="profileEmail"></p>
+
+    <p><strong>Account Status:</strong></p>
+    <p>Active</p>
+
+    <button id="backDashboard">Back to Dashboard</button>
+  </div>
+<div id="changePassword" hidden>
+  <h2>Change Password</h2>
+
+  <div id="passwordMessage"></div>
+
+  <form id="changePasswordForm">
+    <label>Old Password</label>
+    <input type="password" id="oldPassword" required>
+
+    <label>New Password</label>
+    <input type="password" id="newPassword"
+           minlength="8" required>
+
+    <button type="submit">Update Password</button>
+  </form>
+
+  <button id="backFromPassword">Back to Dashboard</button>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
